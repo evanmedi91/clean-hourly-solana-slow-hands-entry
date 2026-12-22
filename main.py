@@ -16,6 +16,8 @@
 # is most of the edge a slow bot has against buy-and-hold.
 # Deterministic and offline: identical bars in, identical
 # orders out, paper money only, nothing leaves the protocol.
+# Revised after a synthetic-bars local run (60 batches, one
+# reply each, cash held while history is short).
 import json
 import math
 import sys
